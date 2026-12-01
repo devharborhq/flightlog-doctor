@@ -1,0 +1,23 @@
+name: Check idea / missed problem
+description: Something a log showed that the tool should catch
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened in the flight
+      description: e.g. "copter drifted in loiter and then toilet-bowled"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: What the log showed
+      description: Message types and values (VIBE, BAT, GPS...). Please don't attach the real log, it contains your home location.
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware and vehicle
+      placeholder: ArduCopter 4.7.1, 5" quad

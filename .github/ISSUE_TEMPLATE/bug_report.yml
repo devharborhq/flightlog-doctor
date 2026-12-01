@@ -1,0 +1,16 @@
+name: Bug report
+description: The tool crashed or reported something wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The command you ran and the output (remove anything personal)
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: flightlog-doctor 0.1.0, Python 3.12, ArduPlane 4.7.1

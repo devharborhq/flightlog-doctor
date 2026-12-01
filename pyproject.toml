@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flightlog-doctor"
+version = "0.1.0"
+description = "Plain-language health report for drone flight logs (ArduPilot .bin, PX4 .ulg planned)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["pymavlink>=2.4.40"]
+keywords = ["ardupilot", "px4", "drone", "uav", "flight log", "dataflash", "mavlink"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+flightlog-doctor = "flightlog.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/devharborhq/flightlog-doctor"
+Issues = "https://github.com/devharborhq/flightlog-doctor/issues"
+
+[tool.setuptools.packages.find]
+include = ["flightlog*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

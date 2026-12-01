@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+# real logs contain a home location: never commit them
+*.bin
+*.BIN
+*.ulg
+*.tlog
